@@ -1,5 +1,7 @@
 # RetroPie on Raspberry Pi OS Desktop: boot to desktop, add a RetroPie launcher, fix HDMI audio
 
+[Deutsche Version](README.de.md)
+
 This guide covers two changes to a Raspberry Pi running the Raspberry Pi OS desktop with RetroPie installed on top:
 
 1. Boot into the desktop, and add a desktop icon that closes the desktop, starts EmulationStation full screen, and returns to the desktop when you quit EmulationStation.
