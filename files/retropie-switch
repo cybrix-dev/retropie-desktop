@@ -1,0 +1,5 @@
+#!/bin/sh
+touch /run/retropie-requested
+systemctl stop lightdm
+systemctl restart getty@tty1
+chvt 1

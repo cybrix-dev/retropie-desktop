@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=RetroPie
+Comment=Close the desktop and start EmulationStation
+Exec=sudo systemd-run --no-block /usr/local/bin/retropie-switch
+Icon=applications-games
+Terminal=false
+Categories=Game;
